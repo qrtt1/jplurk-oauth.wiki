@@ -53,3 +53,5 @@ We try to make it as simple as possible. There are some rules we keep in mind:
 1. API break into the different module. Each module is a section documented in the [Offical API Documentation](http://www.plurk.com/API). Such as Timeline module, it resides in the com.google.jplurk_oauth.module.Timeline class. 
 
 2. The method naming should be the same as the named action in the [Offical API Documentation](http://www.plurk.com/API). It will be the great benefit to the developer who read [Offical API Documentation](http://www.plurk.com/API) and won't get confuse with each other.
+
+3. If access failure, the exception will contains the http status and messages from the Plurk Server Side.
