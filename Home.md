@@ -36,7 +36,7 @@ public class Example {
 
 ## How to get appKey and appSecret ?
 
-After registering your application in the [Plurk App](http://www.plurk.com/PlurkApp/), an unique key will generate for your application.
+After registering your application in the [Plurk App](http://www.plurk.com/PlurkApp/), the unique key pair will generate for your application.
 
 ## How to get access-token and its secret ?
 
