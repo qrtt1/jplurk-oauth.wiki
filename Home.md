@@ -8,7 +8,7 @@
 
 There is a executable example:
 
-```
+```java
 package com.google.jplurk_oauth.example;
 
 import java.util.Properties;
